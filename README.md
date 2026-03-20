@@ -95,14 +95,17 @@ Payouts are based on **objective, verifiable conditions** — not subjective cla
 
 ### Primary Trigger — Rainfall Intensity
 | Condition | Threshold | Payout |
+|-----------|-----------|--------|
 | Rainfall during peak delivery hours | > 25 mm/hour between 7–10 PM | ₹500 |
 
 ### Secondary Trigger — Government Alert
 | Condition | Alert Level | Payout |
+|-----------|-------------|--------|
 | IMD weather alert active in subscriber's city | Orange or Red Alert | ₹300 |
 
 ### Tertiary Trigger — Platform Disruption
 | Condition | Alert Level | Payout |
+|-----------|-------------|--------|
 | Verified platform outage during peak hours | > 30 minutes between 7–10 PM | ₹300 |
 
 > Multiple triggers can activate in the same event (e.g., heavy rain + alert + outage), subject to weekly payout limits.
