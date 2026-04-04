@@ -12,8 +12,8 @@ module.exports = {
   // ── Coverage window (IST, 24h) ────────────────────────────────────────────
   // Coverage is valid only between 18:00 and 23:00 IST
   COVERAGE_WINDOW: {
-    START_HOUR: 0, // 6 PM IST
-    END_HOUR: 24,   // 11 PM IST
+    START_HOUR: 18, // 6 PM IST
+    END_HOUR: 23,   // 11 PM IST
   },
 
   // ── Subscription cutoff (anti-gaming) ────────────────────────────────────
